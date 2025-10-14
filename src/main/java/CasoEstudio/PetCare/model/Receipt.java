@@ -1,3 +1,5 @@
+package CasoEstudio.PetCare.model;
+
 public class Receipt {
     private String receiptId;
     private double total;

@@ -7,25 +7,16 @@
 
 **Desarrolladores**
 - JULIAN DAVID CASTIBLANCO REAL
-
-## Diagramas
-
-- Diagrama casos de uso:
-  ![img_2.png](img_2.png)
-- Diagrama de contexto:
-
-![img_1.png](img_1.png)
-- Diagrama de clases:
-![img_3.png](ModelUml/DiagramaDeClases.png)
-
 ---
 ## Estrategias y principio SOLID
 
 **Estrategias usadas:**
-- Se implementa Factory Methos con ReceiptFactory, lo que facilita crear
-los diferentes tipos de recibos sin acoplamiento.
-- El patron observer aun no se usa, pero esta pensado usar Observer lo que permite notificar automaticamente actualizaciones
-con respecto a las citas o el historial medico.
+Patrones de diseño utilizados
+
+- Strategy (Estrategia): AppointmentValidator (se pueden usar diferentes validadores).
+- Repository (Repositorio): Repositorios en memoria (fáciles de adaptar a una base de datos real después).
+- Factory (Fábrica): ReceiptFactory con PurchaseReceiptFactory y AppointmentReceiptFactory.
+- Facade (Fachada): AppointmentServiceImpl simplifica el flujo de agendamiento de citas.
 
 **Principios SOLID:**
 - S -> ya que le asignamos a cada clase su propia funcion.
@@ -216,10 +207,15 @@ git commit -m "cambios varios"                   # Sin código Jira ni tipo
 ## Diagramas
 
 - Diagrama casos de uso:
-
+  ![img_2.png](ModelUml/DiagramaCasosDeUso.png)
 - Diagrama de contexto:
-
+  ![img_1.png](ModelUml/DiagramaContexto.png)
 - Diagrama de clases:
+  ![img_3.png](ModelUml/DiagramaDeClases.png)
+- Diagrama de Secuencias:
+
+
+---
 
 ## Prebas del funcionamiento del api est
 
