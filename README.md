@@ -11,12 +11,27 @@
 ## Diagramas
 
 - Diagrama casos de uso:
-![img_2.png](img_2.png)
+![img_2.png](ModelUml/DiagramaCasosDeUso.png)
 - Diagrama de contexto:
-![img_1.png](img_1.png)
+![img_1.png](ModelUml/DiagramaContexto.png)
 - Diagrama de clases:
-![img_3.png](img_3.png)
+![img_3.png](ModelUml/DiagramaDeClases.png)
 
+---
+## Estrategias y principio SOLID
+
+**Estrategias usadas:**
+- Se implementa Factory Methos con ReceiptFactory, lo que facilita crear
+los diferentes tipos de recibos sin acoplamiento.
+- El patron observer aun no se usa, pero esta pensado usar Observer lo que permite notificar automaticamente actualizaciones
+con respecto a las citas o el historial medico.
+
+**Principios SOLID:**
+- S -> ya que le asignamos a cada clase su propia funcion.
+- O -> tenemos con fabricas que permite extender sin modificar
+- L -> como podemos sustituir las fabricas concretas sin ningun probllema
+- I -> en ReceiptFactory tiene un contrato simple y especifico
+- D -> aqui con la relacion de appointmen y purchase con receiptFactory, ya que dependen de esta abstracción
 ---
 
 # 🚀 Estrategia de Versionamiento y Branching
@@ -33,7 +48,7 @@
 
 > Utilizamos **GitFlow**, un modelo de ramificación robusto que nos permite mantener un desarrollo organizado y controlado.
 
-![img.png](img.png)
+![img.png](ModelUml/img.png)
 
 ### ¿Por qué GitFlow?
 - ✅ **Desarrollo paralelo:** Múltiples funcionalidades simultáneamente
