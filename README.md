@@ -11,8 +11,10 @@
 ## Diagramas
 
 - Diagrama casos de uso:
-![img_2.png](img_2.png)
+
+  ![img_2.png](img_2.png)
 - Diagrama de contexto:
+
 ![img_1.png](img_1.png)
 - Diagrama de clases:
 ![img_3.png](img_3.png)
