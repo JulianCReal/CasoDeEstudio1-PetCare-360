@@ -11,11 +11,11 @@
 ## Diagramas
 
 - Diagrama casos de uso:
-![img_2.png](ModelUml/img_2.png)
+![img_2.png](ModelUml/DiagramaCasosDeUso.png)
 - Diagrama de contexto:
-![img_1.png](ModelUml/img_1.png)
+![img_1.png](ModelUml/DiagramaContexto.png)
 - Diagrama de clases:
-![img_3.png](ModelUml/img_3.png)
+![img_3.png](ModelUml/DiagramaDeClases.png)
 
 ---
 ## Estrategias y principio SOLID
